@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20"
+      prefWidth="340" prefHeight="280"
+      style="-fx-background-color:#18122B; -fx-padding:44;"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="app.controllers.LoginController">
+
+    <Label text="Mendoza Biblioteca"
+           style="-fx-font-size:18; -fx-font-weight:bold; -fx-text-fill:#DCD6F7;"/>
+
+    <Separator style="-fx-background-color:#443C68;"/>
+
+    <Button text="Entrar como Usuario"
+            maxWidth="Infinity"
+            onAction="#ingresarUsuario"
+            style="-fx-background-color:#635985; -fx-text-fill:#FFFFFF;
+                   -fx-font-weight:bold; -fx-cursor:hand; -fx-padding:11;
+                   -fx-background-radius:7; -fx-font-size:13;"/>
+
+    <Button text="Entrar como Administrador"
+            maxWidth="Infinity"
+            onAction="#ingresarAdmin"
+            style="-fx-background-color:#DCD6F7; -fx-text-fill:#18122B;
+                   -fx-font-weight:bold; -fx-cursor:hand; -fx-padding:11;
+                   -fx-background-radius:7; -fx-font-size:13;"/>
+
+</VBox>
